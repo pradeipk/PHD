@@ -1,0 +1,6 @@
+ticker,n_train,n_test,label_balance_train,LogisticRegression_acc,LogisticRegression_f1,LogisticRegression_auc,RandomForest_acc,RandomForest_f1,RandomForest_auc,GradientBoosting_acc,GradientBoosting_f1,GradientBoosting_auc,Ensemble_acc,Ensemble_f1,Ensemble_auc,best_single_auc,ensemble_beats_best,buy_hold_growth,strategy_growth,strategy_sharpe
+^NSEI,2916,729,0.571,0.5802,0.7344,0.4866,0.5556,0.6792,0.5005,0.5679,0.6991,0.5087,0.5583,0.7051,0.5073,0.5087,False,1.329,1.045,0.18
+RELIANCE.NS,2932,733,0.537,0.5362,0.6375,0.5065,0.4898,0.5731,0.4583,0.4734,0.5532,0.4675,0.487,0.5841,0.4609,0.5065,False,1.114,0.736,-0.43
+TCS.NS,2932,733,0.558,0.5443,0.6831,0.5201,0.5402,0.6095,0.5197,0.4911,0.5804,0.4891,0.5348,0.6384,0.5116,0.5201,False,1.194,1.052,0.19
+HDFCBANK.NS,2932,733,0.562,0.5566,0.7142,0.4805,0.4911,0.5272,0.4919,0.513,0.5765,0.5021,0.528,0.6104,0.4908,0.5021,False,1.242,1.042,0.17
+INFY.NS,2932,733,0.562,0.5402,0.6999,0.4994,0.513,0.6262,0.5086,0.5362,0.6352,0.5224,0.5252,0.6548,0.5144,0.5224,False,1.102,1.13,0.3
